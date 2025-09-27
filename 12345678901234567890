@@ -1,0 +1,7 @@
+echo "# sad100486" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/okaysrg6-art/sad100486.git
+git push -u origin main
